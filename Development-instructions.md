@@ -1,9 +1,13 @@
+### Content
 * [Development requirements](#Development-requirements)
-* []()
-* []()
-* []()
-* []()
-* [Development requirements](#Build-the-React-package-locally-for-testing)
+* [Install peer dependencies](#Install-peer-dependencies)
+* [Authenticate](#Authenticate)
+* [Install the project](#Install-the-project)
+* [Start Storybook for the React widgets](#Start-Storybook-for-the-React-widgets)
+* [Start Storybook for plain JavaScript widgets](#Start-Storybook-for-plain-JavaScript-widgets)
+* [Test package locally](#Test-package-locally)
+  * [Build the React package locally for testing](#Build-the-React-package-locally-for-testing)
+  * [Link the React widgets locally for testing](#Link-the-React-widgets-locally-for-testing)
 
 
 Please follow the steps for local development:
