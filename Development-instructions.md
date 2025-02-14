@@ -8,7 +8,7 @@
 * [Test package locally](#Test-package-locally)
   * [Build the React package locally for testing](#Build-the-React-package-locally-for-testing)
   * [Link the React widgets locally for testing](#Link-the-React-widgets-locally-for-testing)
-
+* [Testing the JavaScript package in a consumer project locally](#Testing-the-JavaScript-package-in-a-consumer-project-locally)
 
 Please follow the steps for local development:
 
@@ -99,3 +99,6 @@ Link the peer dependencies from the consumer project:
 Run the following command in the consumer project: ```npm link path/to/widgets-project-root```
 
 Start the consumer project.
+
+#### Testing the JavaScript package in a consumer project locally 
+If the environment features npm, a local module can be created from the output file. To do this, build the plain JS widgets and place all the files from `dist_plainjs/` in `local_modules/terminology-service-suite/` in your consumer project. Now add `"terminology-service-suite": "file:local_modules/terminology-service-suite"` as a dependency in `package.json` and run `npm install`.
