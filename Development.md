@@ -1,1 +1,1 @@
-Please follow the developer guidelines described in this wiki and in the README.
+Please follow the developer guidelines described in this wiki.
