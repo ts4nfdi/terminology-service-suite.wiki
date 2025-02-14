@@ -30,3 +30,4 @@ Make sure the tag doesn't already exist.
     * Uncheck the box "Set as the latest release"
     * For the title and description, take a look at the other releases
 
+10) Incorporate the changes into the main branch, since this isn't automatically done.
