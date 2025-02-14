@@ -1,16 +1,24 @@
+* [Development requirements](#Development-requirements)
+* []()
+* []()
+* []()
+* []()
+* [Development requirements](#Build-the-React-package-locally-for-testing)
+
+
 Please follow the steps for local development:
 
-**1. Ensure you have the development requirements**
+#### Development requirements
 - Node v16.13.1
 - NPM v8.19.2
 - ElasticUI ^97.3.1
 
-**2. Install peer dependencies**
+#### Install peer dependencies
 ```
 npm install @elastic/eui@97.3.1 @emotion/react@11.13.5 react@17.0.2 react-dom@17.0.2 react-query@3.39.2 axios@1.1.2
 ```
 
-**3. Authenticate**
+#### Authenticate
 
 TS4NFDI GitHub packages are required for development, so authentication is required. Add the following two lines to your local npm configuration file `.npmrc` in the project root. Replace `TOKEN` with your personal access token.
 ```
@@ -18,11 +26,11 @@ TS4NFDI GitHub packages are required for development, so authentication is requi
 //npm.pkg.github.com/:_authToken=TOKEN
 ```
 
-**4. Install the project**
+#### Install the project
 
 `npm install`
 
-**5. Start Storybook for the React widgets**
+#### Start Storybook for the React widgets
 
 To test the changes run
 
@@ -31,7 +39,7 @@ To test the changes run
 The interactive documentation is available via `http://localhost:6006`. 
 For more information, please visit https://storybook.js.org/docs/react/get-started/install/
 
-**6. Start Storybook for plain JavaScript widgets**
+#### Start Storybook for plain JavaScript widgets
 
 The project also features a Storybook for HTML versions of the components. To start this Storybook, you have to install
 the HTML widgets as a local module in the project.
@@ -54,11 +62,11 @@ The React and HTML components can be combined in one Storybook using
 
 Notice that, for this to work,the React Storybook has to be running at `http://localhost:6006` and the HTML Storybook at `http://localhost:6007`.
 
-**7. Test package locally**
+#### Test package locally
 
 When developing a new version of widgets, it can be helpful to include the current locally developed version in another consumer project. Changes to the widgets can be tested before a new version is released. Two methods are described below.
 
-#### Build the React package locally for testing
+##### Build the React package locally for testing
 Build the package locally in the widgets project and install it in the consumer project for testing:
 
 To prevent unexpected behaviour remove the `package-lock.json` file in the widgets project before using
@@ -72,7 +80,7 @@ To prevent unexpected behaviour remove the `package-lock.json` file in the widge
 A `.tgz` folder will be created with the bundled module.
 Add `"@ts4nfdi/terminology-service-suite": "file:../path/to/ts4nfdi-terminology-service-suite-1.17.4.tgz",` to your package.json of the consumer project (adapt path and file name) and do `npm install`.
 
-#### Link the React widgets locally for testing
+##### Link the React widgets locally for testing
 
 Link the widgets project to the consumer project for testing/development:
 
