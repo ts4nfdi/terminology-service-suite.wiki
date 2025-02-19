@@ -24,7 +24,7 @@ npm install @elastic/eui@97.3.1 @emotion/react@11.13.5 react@17.0.2 react-dom@17
 
 #### Authenticate
 
-TS4NFDI GitHub packages are required for development, so authentication is required. Add the following two lines to your local npm configuration file `.npmrc` in the project root. Replace `TOKEN` with your personal access token.
+TS4NFDI GitHub packages are required for development, so authentication is required. Add the following two lines to your local npm configuration file `.npmrc` in the project root. Replace `TOKEN` with your personal access token. To download and install packages from a repository, your personal access token must have the `read:packages` [scope](https://docs.github.com/en/packages/learn-github-packages/about-permissions-for-github-packages#about-scopes-and-permissions-for-package-registries), and your user account must have read permission.
 ```
 @ts4nfdi:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=TOKEN
