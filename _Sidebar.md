@@ -1,4 +1,5 @@
 * [Home](https://github.com/ts4nfdi/terminology-service-suite/wiki)
+* [FAQ](https://github.com/ts4nfdi/terminology-service-suite/wiki/FAQ)
 * [Development](https://github.com/ts4nfdi/terminology-service-suite/wiki/Development)
   * [Development instructions](https://github.com/ts4nfdi/terminology-service-suite/wiki/Development-instructions)
   * [Developing with Storybook](https://github.com/ts4nfdi/terminology-service-suite/wiki/Developing-with-Storybook)
