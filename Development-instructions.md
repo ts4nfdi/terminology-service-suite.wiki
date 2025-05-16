@@ -13,13 +13,13 @@
 Please follow the steps for local development:
 
 #### Development requirements
-- Node v16.13.1
-- NPM v8.19.2
+- Node 20.19.1
+- NPM 10.8.2
 - ElasticUI ^97.3.1
 
 #### Install peer dependencies
 ```
-npm install @elastic/eui@97.3.1 @emotion/react@11.13.5 react@17.0.2 react-dom@17.0.2 react-query@3.39.2 axios@1.1.2
+npm install @elastic/eui@97.3.1 @emotion/react@11.13.5 react@18 react-dom@18 react-query@3.39.2 axios@1.1.2
 ```
 
 #### Authenticate
