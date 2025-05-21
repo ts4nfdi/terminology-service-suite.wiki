@@ -33,4 +33,6 @@ graph TD
 ## References
 
 * [MOD API](https://github.com/FAIR-IMPACT/MOD-API)
+* [Terminology Service Suite](https://github.com/ts4nfdi/terminology-service-suite)
 * [JSKOS API](https://github.com/gbv/jskos-server#api)
+* [cocoda-sdk](https://github.com/gbv/cocoda-sdk/)
