@@ -8,6 +8,8 @@ Terminologies are essential for semantically linking research data across discip
 Terminology Services 4 NFDI (TS4NFDI) aims to standardise and harmonise terminology management within NFDI, facilitating consensus and interoperability across disciplines to achieve a shared knowledge representation framework. During the integration phase, we will consolidate the service design of the API Gateway, Service Wrappers, Mapping Service, and reusable GUI widgets. We will extend the coverage of disciplines and integrate additional terminology sources and services to meet the requirements gathered during the initialization phase.
 
 For further information about TS4NFDI you could watch this following video on YouTube. To start the video just click on the following image:
+
+
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/crYgdEjliFY/0.jpg)](https://www.youtube.com/watch?v=crYgdEjliFY)
 
 
