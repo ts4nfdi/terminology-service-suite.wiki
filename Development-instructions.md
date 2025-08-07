@@ -30,6 +30,8 @@ TS4NFDI GitHub packages are required for development, so authentication is requi
 //npm.pkg.github.com/:_authToken=TOKEN
 ```
 
+### Old setup
+
 #### Install the project
 
 `npm install`
@@ -66,6 +68,24 @@ The React and HTML components can be combined in one Storybook using
 
 Notice that, for this to work,the React Storybook has to be running at `http://localhost:6006` and the HTML Storybook at `http://localhost:6007`.
 
+### New setup
+
+#### Install the root project
+
+`npm install`
+
+#### Install sub-projects and run Storybook
+```
+cd packages/react
+npm install
+npm run storybook
+
+cd packages/js
+npm install
+npm run storybook
+```
+
+
 #### Test package locally
 
 When developing a new version of widgets, it can be helpful to include the current locally developed version in another consumer project. Changes to the widgets can be tested before a new version is released. Two methods are described below.
@@ -100,5 +120,5 @@ Run the following command in the consumer project: ```npm link path/to/widgets-p
 
 Start the consumer project.
 
-#### Testing the JavaScript package in a consumer project locally 
+#### Testing the JavaScript package in a consumer project locally (old project setup)
 If the environment features npm, a local module can be created from the output file. To do this, build the plain JS widgets and place all the files from `dist_plainjs/` in `local_modules/terminology-service-suite/` in your consumer project. Now add `"terminology-service-suite": "file:local_modules/terminology-service-suite"` as a dependency in `package.json` and run `npm install`.
