@@ -19,7 +19,7 @@ Please follow the steps for local development:
 
 #### Install peer dependencies
 ```
-npm install @elastic/eui@102.1 @emotion/react@11.13.5 react@18.3 react-dom@18.3 react-query@3.39.2 axios@1.1.2 moment@2.30.1 @elastic/datemath@5.0.3
+npm install @elastic/eui@102.0.0 @emotion/react@11.13.5 react@18.3 react-dom@18.3 react-query@3.39.2 axios@1.1.2 moment@2.30.1 @elastic/datemath@5.0.3
 ```
 
 #### Authenticate
