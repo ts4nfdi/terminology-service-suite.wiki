@@ -30,45 +30,7 @@ TS4NFDI GitHub packages are required for development, so authentication is requi
 //npm.pkg.github.com/:_authToken=TOKEN
 ```
 
-### Old setup
-
-#### Install the project
-
-`npm install`
-
-#### Start Storybook for the React widgets
-
-To test the changes run
-
-`npm run storybook:react`
-
-The interactive documentation is available via `http://localhost:6006`. 
-For more information, please visit https://storybook.js.org/docs/react/get-started/install/
-
-#### Start Storybook for plain JavaScript widgets
-
-The project also features a Storybook for HTML versions of the components. To start this Storybook, you have to install
-the HTML widgets as a local module in the project.
-
-`npm run build:plainJS` 
-
-builds the widgets for non-React projects. The output can be found
-in `dist_plainjs/`. This process uses a forked and adapted version of the community
-plugin [esbuild-dynamic-import](https://github.com/ts4nfdi/esbuild-dynamic-import).
-
-After that, start the Storybook with 
-
-`npm run storybook:html`
-
-The interactive documentation is available at `http://localhost:6007`.
-
-The React and HTML components can be combined in one Storybook using 
-
-`npm run storybook`
-
-Notice that, for this to work,the React Storybook has to be running at `http://localhost:6006` and the HTML Storybook at `http://localhost:6007`.
-
-### New setup
+### Setup
 
 #### Install the root project
 
@@ -122,3 +84,43 @@ Start the consumer project.
 
 #### Testing the JavaScript package in a consumer project locally (old project setup)
 If the environment features npm, a local module can be created from the output file. To do this, build the plain JS widgets and place all the files from `dist_plainjs/` in `local_modules/terminology-service-suite/` in your consumer project. Now add `"terminology-service-suite": "file:local_modules/terminology-service-suite"` as a dependency in `package.json` and run `npm install`.
+
+
+
+### Old setup - deprecated
+
+#### Install the project
+
+`npm install`
+
+#### Start Storybook for the React widgets
+
+To test the changes run
+
+`npm run storybook:react`
+
+The interactive documentation is available via `http://localhost:6006`. 
+For more information, please visit https://storybook.js.org/docs/react/get-started/install/
+
+#### Start Storybook for plain JavaScript widgets
+
+The project also features a Storybook for HTML versions of the components. To start this Storybook, you have to install
+the HTML widgets as a local module in the project.
+
+`npm run build:plainJS` 
+
+builds the widgets for non-React projects. The output can be found
+in `dist_plainjs/`. This process uses a forked and adapted version of the community
+plugin [esbuild-dynamic-import](https://github.com/ts4nfdi/esbuild-dynamic-import).
+
+After that, start the Storybook with 
+
+`npm run storybook:html`
+
+The interactive documentation is available at `http://localhost:6007`.
+
+The React and HTML components can be combined in one Storybook using 
+
+`npm run storybook`
+
+Notice that, for this to work,the React Storybook has to be running at `http://localhost:6006` and the HTML Storybook at `http://localhost:6007`.
