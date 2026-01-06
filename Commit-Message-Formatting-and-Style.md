@@ -30,3 +30,6 @@ In short:
 **HINT**: Parameter renaming is a BREAKING CHANGE! Type changes of parameter functions are BREAKING CHANGES!
 
 **HINT 2**: Don't use Emoji in commit messages (e.g. :bug:), because it breaks semantic versioning!
+
+### Styling
+Use prettier and ESLint! Prettier runs automatically before committing, and any changes made by Prettier must be committed in a second commit afterwards.
