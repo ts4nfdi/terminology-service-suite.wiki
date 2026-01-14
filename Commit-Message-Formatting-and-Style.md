@@ -33,3 +33,6 @@ In short:
 
 ### Styling
 Use prettier and ESLint! Prettier runs automatically before committing, and any changes made by Prettier must be committed in a second commit afterwards.
+
+### Naming Conventions
+https://conventional-branch.github.io/
