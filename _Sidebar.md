@@ -3,7 +3,7 @@
 * [Development](https://github.com/ts4nfdi/terminology-service-suite/wiki/Development)
   * [Development instructions](https://github.com/ts4nfdi/terminology-service-suite/wiki/Development-instructions)
   * [Developing with Storybook](https://github.com/ts4nfdi/terminology-service-suite/wiki/Developing-with-Storybook)
-  * [Commit message formatting](https://github.com/ts4nfdi/terminology-service-suite/wiki/Commit-Message-Formatting-And-Style)
+  * [Commit message formatting and style](https://github.com/ts4nfdi/terminology-service-suite/wiki/Commit-Message-Formatting-And-Style)
   * [Run Storybook with Docker](https://github.com/ts4nfdi/terminology-service-suite/wiki/Run-Storybook-with-Docker-(WIP!))
   * [How to patch a previous release](https://github.com/ts4nfdi/terminology-service-suite/wiki/How-to-patch-a-previous-release)
   * [Why patch-package and the prepare script?](https://github.com/ts4nfdi/terminology-service-suite/wiki/Why-patch%E2%80%90package-and-the-prepare-script%3F)
