@@ -31,6 +31,8 @@ In short:
 
 **HINT 2**: Don't use Emoji in commit messages (e.g. :bug:), because it breaks semantic versioning!
 
+**HINT 3**: Use upper case and lower case letters accordingly - _Fix: something_ will not trigger a release
+
 ### Styling
 Use prettier and ESLint! Prettier runs automatically before committing, and any changes made by Prettier must be committed in a second commit afterwards.
 
