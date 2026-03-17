@@ -52,7 +52,7 @@ npm run storybook
 
 When developing a new version of widgets, it can be helpful to include the current locally developed version in another consumer project. Changes to the widgets can be tested before a new version is released. Two methods are described below.
 
-##### Build the React package locally for testing
+##### First approach: Build the React package locally for testing
 Build the package locally in the widgets project and install it in the consumer project for testing:
 
 To prevent unexpected behaviour remove the `package-lock.json` file in the widgets project before using
@@ -66,7 +66,12 @@ To prevent unexpected behaviour remove the `package-lock.json` file in the widge
 A `.tgz` folder will be created with the bundled module.
 Add `"@ts4nfdi/terminology-service-suite": "file:../path/to/ts4nfdi-terminology-service-suite-1.17.4.tgz",` to your package.json of the consumer project (adapt path and file name) and do `npm install`.
 
-##### Link the React widgets locally for testing
+
+-------------------------------------- 
+
+
+
+##### Second approach: Link the React widgets locally for testing
 
 Link the widgets project to the consumer project for testing/development:
 
