@@ -39,6 +39,23 @@ cd packages/react
 npm install @elastic/eui@102.0.0 @emotion/react@11.13.5 react@18.2.0 react-dom@18.2.0 react-query@3.39.2 axios@1.1.2 moment@2.30.1 @elastic/datemath@5.0.3 @emotion/css@11.13.5 @elastic/eui-theme-borealis@1.0.0
 ```
 
+#### Troubleshooting
+
+If you had already installed the project dependencies and the project suddenly stopped working correctly, first delete the `node_modules` folder and `package-lock.json` file from both the root directory and the React package directory.
+
+Then, from the root directory of the project (`terminology-service-suite`), run:
+
+```
+npm install
+
+```
+
+If you get an error, add  ``` --legacy-peer-deps ``` to the end of the command above.
+
+
+
+
+
 #### Install sub-projects and run Storybook
 ```
 cd packages/react
