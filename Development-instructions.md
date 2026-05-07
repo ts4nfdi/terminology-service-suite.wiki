@@ -54,11 +54,6 @@ npm install @elastic/eui@102.0.0 @emotion/react@11.13.5 react@18.2.0 react-dom@1
 then try ```npm install ```
 
 
-If you get an error, add  ``` --legacy-peer-deps ``` to the end of the command above.
-
-
-
-
 #### Install sub-projects and run Storybook
 ```
 cd packages/react
