@@ -38,6 +38,16 @@ TS4NFDI GitHub packages are required for development, so authentication is requi
 cd packages/react
 npm install @elastic/eui@102.0.0 @emotion/react@11.13.5 react@18.2.0 react-dom@18.2.0 react-query@3.39.2 axios@1.1.2 moment@2.30.1 @elastic/datemath@5.0.3 @emotion/css@11.13.5 @elastic/eui-theme-borealis@1.0.0
 ```
+#### Install sub-projects and run Storybook
+```
+cd packages/react
+npm install
+npm run storybook
+
+cd packages/js
+npm install
+npm run storybook
+```
 
 #### Troubleshooting
 
@@ -53,17 +63,6 @@ npm install @elastic/eui@102.0.0 @emotion/react@11.13.5 react@18.2.0 react-dom@1
 
 then try ```npm install ```
 
-
-#### Install sub-projects and run Storybook
-```
-cd packages/react
-npm install
-npm run storybook
-
-cd packages/js
-npm install
-npm run storybook
-```
 
 
 #### Test package locally
