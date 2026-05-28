@@ -82,6 +82,7 @@ To prevent unexpected behaviour remove the `package-lock.json` file in the widge
 
 A `.tgz` folder will be created with the bundled module.
 Add `"@ts4nfdi/terminology-service-suite": "file:../path/to/ts4nfdi-terminology-service-suite-1.17.4.tgz",` to your package.json of the consumer project (adapt path and file name) and run `npm install`.
+
 If the changes are not visible, delete node_modules and run `npm install` again.
 
 -------------------------------------- 
