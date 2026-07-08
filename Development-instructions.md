@@ -54,7 +54,7 @@ npm run storybook
 
 If you had already installed the project dependencies and the project suddenly stopped working correctly, first delete the `node_modules` folder and the `package-lock.json` file from both the project root directory (`terminology-service-suite`) and the React package directory (`packages/react`).
 
-Then, run the installation command from the ``` cd packages/react``` directory: 
+Then, run the installation command from the ```cd packages/react``` directory: 
 
 ``` 
 npm install @elastic/eui@115.0.0 @emotion/react@11.13.5 react@18.2.0 react-dom@18.2.0 react-query@3.39.2 axios@1.1.2 moment@2.30.1 @elastic/datemath@5.0.3 @emotion/css@11.13.5 @elastic/eui-theme-borealis@7.0.0 
@@ -62,6 +62,14 @@ npm install @elastic/eui@115.0.0 @emotion/react@11.13.5 react@18.2.0 react-dom@1
 
 
 then try ```npm install ```
+
+
+At the end, if you still get errors such as:
+
+The inferred type of 'WidgetsNames' cannot be named without a reference to '.././../../../js/node_modules/@types/react'. This is likely not portable. A type annotation is necessary.
+
+delete the node_modules folder inside packages/js and do not install anything else there.
+
 
 
 
