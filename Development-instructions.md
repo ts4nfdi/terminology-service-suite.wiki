@@ -66,7 +66,7 @@ then try ```npm install ```
 
 At the end, if you still get errors such as:
 
-The inferred type of 'WidgetsNames' cannot be named without a reference to '.././../../../js/node_modules/@types/react'. This is likely not portable. A type annotation is necessary.
+``` The inferred type of 'WidgetsNames' cannot be named without a reference to .././../../../js/node_modules/@types/react. This is likely not portable. A type annotation is necessary. ```
 
 delete the node_modules folder inside packages/js and do not install anything else there.
 
