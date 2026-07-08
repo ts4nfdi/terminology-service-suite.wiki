@@ -36,7 +36,7 @@ TS4NFDI GitHub packages are required for development, so authentication is requi
 #### Install peer dependencies in sub-project
 ```
 cd packages/react
-npm install @elastic/eui@102.0.0 @emotion/react@11.13.5 react@18.2.0 react-dom@18.2.0 react-query@3.39.2 axios@1.1.2 moment@2.30.1 @elastic/datemath@5.0.3 @emotion/css@11.13.5 @elastic/eui-theme-borealis@1.0.0
+npm install @elastic/eui@115.0.0 @emotion/react@11.13.5 react@18.2.0 react-dom@18.2.0 react-query@3.39.2 axios@1.1.2 moment@2.30.1 @elastic/datemath@5.0.3 @emotion/css@11.13.5 @elastic/eui-theme-borealis@7.0.0
 ```
 #### Install sub-projects and run Storybook
 ```
@@ -57,7 +57,7 @@ If you had already installed the project dependencies and the project suddenly s
 Then, run the installation command from the ``` cd packages/react``` directory: 
 
 ``` 
-npm install @elastic/eui@102.0.0 @emotion/react@11.13.5 react@18.2.0 react-dom@18.2.0 react-query@3.39.2 axios@1.1.2 moment@2.30.1 @elastic/datemath@5.0.3 @emotion/css@11.13.5 @elastic/eui-theme-borealis@1.0.0 
+npm install @elastic/eui@115.0.0 @emotion/react@11.13.5 react@18.2.0 react-dom@18.2.0 react-query@3.39.2 axios@1.1.2 moment@2.30.1 @elastic/datemath@5.0.3 @emotion/css@11.13.5 @elastic/eui-theme-borealis@7.0.0 
 ``` 
 
 
