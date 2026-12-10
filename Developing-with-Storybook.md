@@ -41,17 +41,18 @@ Do a `npm run build:plainJS` before testing the HTML Storybook.
 
 ## Testing the React stories
 
-The React stories are also tests. They run with Vitest in a real browser (Chromium, with Playwright):
-- Every story is a render test. It fails if the story throws an error while rendering.
-- If a story has a play function, it runs after the render, like a user: it clicks, types and checks the result. The test fails if a check fails.
+Stories with a play function are also tests. They run with Vitest in a real browser (Chromium, with Playwright):
+- The play function runs after the story is rendered, like a user: it clicks, types and checks the result. The test fails if the story throws an error while rendering, or if a check fails.
+- Only stories with a play function are tested. Storybook gives these stories the tag `play-fn` automatically, and `vite.config.mts` only includes this tag (`tags: { include: ["play-fn"] }`).
+- Stories without a play function (e.g. state stories like Loading or Error) are not tested. You only see them in Storybook.
 
 ### Run the tests
 Run these commands from `packages/react`:
 
 | Command | What it does |
 |---|---|
-| `npm run test:storybook:run` | Runs all story tests once. |
-| `npm run test:storybook` | Runs all story tests in watch mode (runs again after each change). |
+| `npm run test:storybook:run` | Runs all stories with a play function once. |
+| `npm run test:storybook` | Same, in watch mode (runs again after each change). |
 | `npm run test:storybook:run -- src/components/widgets/EntityListWidget` | Runs only the tests of one widget folder. |
 | `npm run test:storybook:run -- src/components/widgets/EntityListWidget -t Individuals` | Runs only one story, by its name. |
 
@@ -61,6 +62,7 @@ You can also see a play function in Storybook: run `npm run storybook`, open the
 
 ### Where the code goes
 - Write the play functions in `WidgetStories.ts` and export them. Connect them in the story with `play:`.
+- State stories (stories that differ by the state of the data, e.g. Loading or Error) go in `Widget.stories.tsx`, next to the Default story.
 - Use case stories (stories that only differ by their props) go in `Widget.useCases.stories.tsx`, with `tags: ["!autodocs"]` and a title that ends with `/Use Cases`, e.g. `title: "Search/EntityListWidget/Use Cases"`.
 - Example: `src/components/widgets/EntityListWidget`.
 
